@@ -1,28 +1,14 @@
 {
   "name": "moss-monitor",
-  "version": "1.0.1",
-  "main": "index.js",
-  "exports": "./index.js",
+  "version": "1.0.0",
+  "main": "lib/index.js",
   "dsh": {
-    "plugins": [{
-      "id": "moss-monitor",
-      "entry": "index.js"
-    }]
-  },
-  "dh": {
-    "plugins": [{
-      "id": "moss-monitor",
-      "entry": "index.js"
-    }]
-  },
-  "deepseek-harness": {
-    "plugins": [{
-      "id": "moss-monitor",
-      "entry": "index.js"
-    }]
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
   }
 
- , "name": "moss-monitor",
+ ,"name": "moss-monitor",
   "version": "1.0.0",
   "description": "MOSS Quota Monitor Console (OpenAI-compatible protocol) / MOSS 额度监控台",
   "main": "lib/index.js",
