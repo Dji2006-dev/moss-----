@@ -1,13 +1,26 @@
 {
   "name": "moss-monitor",
-  "version": "1.0.0",
-  "main": "lib/index.js",
+  "version": "1.0.1",
+  "main": "index.js",
+  "exports": "./index.js",
   "dsh": {
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    }
+    "plugins": [{
+      "id": "moss-monitor",
+      "entry": "index.js"
+    }]
+  },
+  "dh": {
+    "plugins": [{
+      "id": "moss-monitor",
+      "entry": "index.js"
+    }]
+  },
+  "deepseek-harness": {
+    "plugins": [{
+      "id": "moss-monitor",
+      "entry": "index.js"
+    }]
   }
-
 
  , "name": "moss-monitor",
   "version": "1.0.0",
