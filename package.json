@@ -1,17 +1,30 @@
 {
   "name": "moss-monitor",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "main": "lib/index.js",
   "files": [
     "lib",
     "client",
-    "cordis.patch.yml"
+    "cordis.patch.yml",
+    "package.json"
   ],
   "dsh": {
-    "plugin": {
-      "entry": "lib/index.js",
-      "overlay": "cordis.patch.yml"
-    }
+    "plugins": [
+      {
+        "id": "moss-monitor",
+        "entry": "lib/index.js",
+        "overlay": "cordis.patch.yml",
+        "description": "MOSS Quota Monitor Console"
+      }
+    ]
+  },
+  "cordis": {
+    "plugins": [
+      {
+        "id": "moss-monitor",
+        "entry": "lib/index.js"
+      }
+    ]
   }
 
 
