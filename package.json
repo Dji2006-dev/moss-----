@@ -1,6 +1,16 @@
 {
   "name": "moss-monitor",
   "version": "1.0.0",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+
+
+ , "name": "moss-monitor",
+  "version": "1.0.0",
   "description": "MOSS Quota Monitor Console (OpenAI-compatible protocol) / MOSS 额度监控台",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
