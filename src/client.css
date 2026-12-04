@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+/* 深空黑背景 */
+body {
+    background-color: #050505;
+    background-image: radial-gradient(circle at 50% 50%, #1a1a2e 0%, #050505 100%);
+    color: #e0e0e0;
+    font-family: 'Orbitron', sans-serif;
+    margin: 0;
+    padding: 20px;
+    overflow: hidden; /* 防止拖拽时出现滚动条 */
+}
+
+/* 科幻卡片：霓虹边框 */
+.quota-card {
+    background: rgba(10, 10, 15, 0.95);
+    border: 2px solid #00f3ff;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 243, 255, 0.4), 
+                inset 0 0 10px rgba(0, 243, 255, 0.2);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    user-select: none;
+}
+
+/* 额度数字 */
+.quota-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00f3ff;
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.8);
+}
+
+/* 低于20%时，数字变红闪烁 */
+.quota-value.danger {
+    color: #ff003c;
+    text-shadow: 0 0 10px #ff003c, 0 0 20px #ff003c;
+    animation: blink-danger 1s infinite alternate;
+}
+
+@keyframes blink-danger {
+    0% { opacity: 1; }
+    100% { opacity: 0.4; }
+}
+
+/* 拖拽手柄样式（如果要的话） */
+.drag-handle {
+    cursor: grab;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #333;
+    margin-bottom: 10px;
+    color: #00f3ff;
+    font-size: 14px;
+}

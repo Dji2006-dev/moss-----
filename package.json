@@ -1,0 +1,48 @@
+{
+  "name": "moss-monitor",
+  "version": "1.0.0",
+  "description": "MOSS Quota Monitor Console (OpenAI-compatible protocol) / MOSS 额度监控台",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "client"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+   "build": "tsc"
+  },
+  "keywords": [
+    "cordis",
+    "dsh",
+    "openai-completions",
+    "openai",
+    "monitor",
+    "react"
+  ],
+  "license": "MIT",
+  "cordis": {
+    "public": "client",
+    "description": {
+      "en": "MOSS Quota Monitor Console (OpenAI-compatible protocol)",
+      "zh-CN": "MOSS 额度监控台（强制 OpenAI 兼容协议）"
+    }
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-rnd": "^10.4.14"
+  },
+  "peerDependencies": {
+    "cordis": "^3.8.3",
+    "dsh": "*"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.79",
+    "@types/react-dom": "^18.2.25",
+    "concord": "^0.2.4",
+    "typescript": "^5.6.3"
+  }
+}

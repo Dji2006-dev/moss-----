@@ -1,0 +1,7 @@
+- id: moss-monitor
+  # 这里的路径指向你编译后的入口文件，通常是 lib/index.js
+  path: ./lib/index.js
+  # 如果你需要传递初始配置，可以在这里写 config
+  # config:
+  #   apiUrl: "https://integrate.api.nvidia.com/v1"
+  #   refreshInterval: 600000
